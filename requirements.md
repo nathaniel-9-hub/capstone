@@ -4,7 +4,7 @@
 
 - Create a polished, mobile-friendly independent student website concept about Shoprite at Kumasi City Mall in Asokwa, Kumasi.
 - Do not call it Shoprite’s official website or imply endorsement or approval.
-- Do not invent store hours, active promotions, current prices, stock, delivery, or other unverified services.
+- Do not invent Shoprite-specific hours, active promotions, current prices, stock, delivery, or other unverified services. Published mall hours may be shown only when sourced and clearly distinguished from Shoprite branch hours.
 - Label all sample items/prices as examples only; use Ghana cedis (GH₵).
 
 ## Pages and navigation
@@ -20,6 +20,7 @@
 - Phone: 055 656 1022.
 - Mall website: https://www.kumasicitymall.com/
 - Mall directory: https://www.kumasicitymall.com/kumasi-city-mall-stores
+- Published Kumasi City Mall trading schedule: Monday–Saturday, 9am–9pm; Sunday and public holidays, 10am–9pm. Identify these as mall hours, not confirmed Shoprite hours, and link the mall directory.
 - Include a directions link that opens a map route to Kumasi City Mall.
 
 ## Accessibility and implementation
